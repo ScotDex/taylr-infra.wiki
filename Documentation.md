@@ -47,6 +47,24 @@ Modernization of database? (Himo a better choice in that case)
 
 Final solution in place for landing page, objective in this case was modernization - old landing page was jammed full of jquery trash which all needed to be set on fire, loaded all relevant images onto cloud flares edge network and deleted local image base - landing page is now officially entirely serverless - improved SEO on landing page including repairing favicon and preview image of taylor to live dangerously. Only modification required now is to repoint the URL to the new site and we should be golden. I have an archive of the old landing page which I have cloned from the server for storage requirements.
 
+# Domain 
+
+[taylrdev.socketkill.com](https://taylrdev.socketkill.com/)
+
+Sub-Directory established for dev enviroment
+
+All images loaded onto cloudflare edge network for API caching (something that can be improved upon as it appears caching is not engaged)
+
+Edge endpoint established for usage - https://edge.socketkill.com/taylr/
+
+Zero cost to functionality apart from following.
+
+<img width="506" height="356" alt="image" src="https://github.com/user-attachments/assets/08ae12b4-deb4-4b17-989c-a4bb3dda64c3" />
+
+Eliminated requirement for total storage of all images
+Cert bot removal
+Nginx functionality.
+
 # Alliance Auth Documentation
 
 By Will Francis
