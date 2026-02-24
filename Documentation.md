@@ -43,6 +43,10 @@ Dev tools deployed for performance monitoring (dont know a great deal about AWS 
 
 Modernization of database? (Himo a better choice in that case)
 
+# Landing Page Redev
+
+Final solution in place for landing page, objective in this case was modernization - old landing page was jammed full of jquery trash which all needed to be set on fire, loaded all relevant images onto cloud flares edge network and deleted local image base - landing page is now officially entirely serverless - improved SEO on landing page including repairing favicon and preview image of taylor to live dangerously. Only modification required now is to repoint the URL to the new site and we should be golden. I have an archive of the old landing page which I have cloned from the server for storage requirements.
+
 # Alliance Auth Documentation
 
 By Will Francis
