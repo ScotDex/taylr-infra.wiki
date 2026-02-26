@@ -4,6 +4,11 @@ sudo apt-mark hold linux-aws linux-headers-aws linux-image-aws redis-server redi
 
 Ran the above command - held upgrades that require reboot - ram consumption holding at 60%
 
+Restored and tested cert bot
+
+<img width="932" height="425" alt="image" src="https://github.com/user-attachments/assets/503e195c-4299-4da3-b342-cafa5e2dedcb" />
+
+
 ============
 We will let Rom make some decisions, so here is some questions, optoins, and professional advice.
 
