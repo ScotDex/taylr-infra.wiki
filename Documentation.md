@@ -1,3 +1,10 @@
+## Update
+
+sudo apt-mark hold linux-aws linux-headers-aws linux-image-aws redis-server redis-tools && sudo apt upgrade
+
+Ran the above command - held upgrades that require reboot - ram consumption holding at 60%
+
+============
 We will let Rom make some decisions, so here is some questions, optoins, and professional advice.
 
 Short Term:  Functionality.  ANYTHING as long as it works.
