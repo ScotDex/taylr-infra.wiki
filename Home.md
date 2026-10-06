@@ -13,7 +13,7 @@ Infrastructure and operations for **[auth.taylr.space](https://auth.taylr.space)
 | **Audit (CorpTools)** | https://auth.taylr.space/audit/ |
 | **Landing page** | https://taylr.space (Cloudflare Pages, proxied) |
 | **Status alerts** | Discord `#status` |
-| **Operator** | Dex ([ownership](docs/ownership.md)) |
+| **Operator** |
 
 ## Architecture
 
