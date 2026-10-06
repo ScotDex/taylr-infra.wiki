@@ -51,7 +51,7 @@ docker compose restart nginx              # fixes most 502s
 
 ## Need help?
 
-- **Site down / errors** → Gillen
+- **Site down / errors** → Dex
 - **Member access / groups** → Directors
 - **Billing / DNS / firewall** → CEO
 
