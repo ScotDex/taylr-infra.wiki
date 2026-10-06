@@ -6,7 +6,7 @@ Who controls what. Update this whenever anything changes hands.
 
 | Asset | Owner | Role | Access method |
 |---|---|---|---|
-| Server administration (EC2, Docker stack) | **Gillen** | Operator | SSH key |
+| Server administration (EC2, Docker stack)| Operator | SSH key |
 | EVE SSO application registration | **Dexomus Viliana** | Registrant | developers.eveonline.com (personal EVE account) |
 | AWS account & billing | **<CEO>** | Account owner | AWS console |
 | Domain `taylr.space` & DNS (Route 53) | **<CEO>** | Registrant | AWS console |
